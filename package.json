@@ -50,5 +50,10 @@
   },
   "dependencies": {
     "fastify": "^5.12.7"
+  },
+  "overrides": {
+    "dependency-cruiser": {
+      "semver": "7.8.6"
+    }
   }
 }
